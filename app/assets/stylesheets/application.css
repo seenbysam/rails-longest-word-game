@@ -8,3 +8,13 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+ .letters {
+  background: rgb(45, 108, 255);
+  position: relative;
+  padding: 15px;
+  min-width: 70px;
+  text-align: center;
+  margin:0 4px;
+  color: white;
+
+ }

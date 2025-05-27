@@ -1,0 +1,22 @@
+<div class="container">
+  <div class="row d-flex">
+    <div class="col-12 mt-5">
+      <h1>Result</h1>
+    </div>
+    <div id="result" class="col-12 mt-5">
+      <span style="display:none" id="guess"><%= params[:guess] %></span>
+      <h2><%= params[:guess] %></h2>
+      <h2><%= @letters %></h2>
+      <h2><%= @guess %></h2>
+      <h2><%= @compare %></h2>
+      <% if @compare %>
+        <h2>included</h2>
+      <% else %>
+        <h2>not included</h2>
+      <% end %>
+    </div>
+    <div class="col-12 mt-5">
+      <%= link_to "Play again", :new %>
+    </div>
+  </div>
+</div>
